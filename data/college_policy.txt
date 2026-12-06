@@ -1,0 +1,12 @@
+COLLEGE STUDENT POLICY
+1.Refund Policy: Students can request a fee refund within 10 days of admission.
+
+2.Attendance Policy:Students must have 70% attendence for the final examination.
+
+3.Examination Policy:Students have to fill exam registration form within given date.
+
+4.Library Policy:Student can bought only 2 books at a time.
+
+5.Fee policy:Pay semester fees before the last college day.
+
+6.Bus Policy:Student only has bus on 9.30 Am morning and 4.30 pm in evening.
